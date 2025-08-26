@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chá de Casa Nova</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Ícone da casa na aba -->
+  <link rel="icon" href="imagens/casa.png" type="image/x-icon" />
+</head>
+</head>
+<body>
+
+  <!-- Cabeçalho com foto, frase, data/hora/local -->
+  <header id="topo-evento" style="text-align:center; margin-bottom: 30px;">
+    <img src="imagens/igor.jpeg" 
+     alt="Chá de Casa Nova" 
+     style="width: 200px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);" />
+
+    <h1>🏠 Lista de Presentes – Chá de Casa Nova</h1>
+    <p style="font-style: italic; font-weight: bold; color: #8b3e3e; font-size: 1.2em; margin: 10px 0 20px;">
+      Venha celebrar conosco esta nova etapa cheia de amor e alegria!
+    </p>
+    <p style="font-weight: bold; color: #5a3b3b; font-size: 1em;">
+      📅 Data: 18 de Outubro de 2025<br/>
+      🕒 Hora: 16:30<br/>
+      📍 Local: Espaço Varandas, nº 19 - Boa Esperança - Seropédica/RJ<br/>
+          Cores de preferência ( Preto, Branco e Bambu)
+    </p>
+  </header>
+<div id="filtro-categorias" style="margin-bottom: 20px; text-align: center;"></div>
+<div id="presentes"></div>
+
+  <div id="presentes"></div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Reservar presente</h2>
+      <p id="itemSelecionado"></p>
+      <input type="text" id="nomeInput" placeholder="Digite seu nome completo" />
+      <button id="confirmarBtn">Confirmar</button>
+      <button id="cancelarBtn">Cancelar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
